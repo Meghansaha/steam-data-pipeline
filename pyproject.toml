@@ -1,0 +1,13 @@
+[project]
+name = "steam-data-pipeline"
+version = "0.1.0"
+requires-python = ">= 3.9.0"
+dependencies = [
+    "python-dotenv>=1.0.0",
+    "pathlib>=1.0.1",
+    "polars[pyarrow]>=1.36.1",
+    "requests>=2.32.5",
+    "ruff>=0.15.1",
+    "duckdb>=1.4.4",
+    "pyarrow>=21.0.0",
+]

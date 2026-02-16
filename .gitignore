@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+
+# Virtual environments
+.venv/
+env/
+venv/
+ENV/
+
+# IDE / editor configs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Linter / tool caches
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+
+# Data / databases
+data/
+*.duckdb
+
+# Secrets / keys
+*.env
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
