@@ -58,7 +58,7 @@ def fetch_games_data(user_id, api_key):
       if calling this frequently.
     Example
     -------
-    df_player_games, df_games_data = fetch_player_data(USER_ID="7656119XXXXXXXXXX", API_KEY="YOUR_KEY")
+    df_player_games, df_games_data = fetch_games_data(USER_ID="7656119XXXXXXXXXX", API_KEY="YOUR_KEY")
     """
     ## Imports----
     import requests
